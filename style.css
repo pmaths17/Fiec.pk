@@ -1,0 +1,240 @@
+/* --------------------------------------------------
+   FONTS
+-------------------------------------------------- */
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* --------------------------------------------------
+   GENERAL UTILITIES
+-------------------------------------------------- */
+.space16 {
+    height: 16px;
+    width: 100%;
+    display: block;
+}
+
+/* --------------------------------------------------
+   NAVBAR
+-------------------------------------------------- */
+.navbarbg,
+.container-fluid {
+    background-color: #0f4982 !important;
+}
+
+.nav-item {
+    margin: 12px;
+}
+
+.nav-link {
+    margin-top: 6px;
+    padding: 9px 19px !important;
+    border: 2px solid #fff !important;
+    border-radius: 20px !important;
+    color: #fff !important;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.nav-link.active:hover {
+    background-color: #ffffff !important;
+    color: #0f4982 !important;
+    border-color: #ffffff !important;
+}
+
+/* --------------------------------------------------
+   DROPDOWN MENU
+-------------------------------------------------- */
+.dropdown-menu {
+    background-color: #0f4982 !important;
+    border: none;
+}
+
+.dropdown-item {
+    color: #fff !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active {
+    background-color: #0c3a67 !important;
+    color: #f1ece6 !important;
+}
+
+/* --------------------------------------------------
+   HERO / CAROUSEL
+-------------------------------------------------- */
+#map {
+    position: relative;
+}
+
+/* Glassmorphic card over carousel */
+.card-over-carousel {
+    position: absolute;
+    top: 56%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    width: 50%;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 20px;
+}
+
+.cardtext {
+    margin-top: 1%;
+    margin-left: 6%;
+    color: #fff;
+    font-size: 22px;
+}
+
+/* Remove underlines + focus outlines */
+.card-over-carousel .dropdown-toggle,
+.card-over-carousel .dropdown-item {
+    text-decoration: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* --------------------------------------------------
+   CUSTOM BUTTONS
+-------------------------------------------------- */
+.custom-button {
+    padding: 14px 28px !important;
+    font-size: 15px !important;
+    margin-right: 12px;
+    border-radius: 30px;
+    background-color: #29b54a;
+    color: #f1ece6;
+    font-weight: bolder;
+}
+
+.custom-button:hover {
+    background-color: #ffffff !important;
+    color: #0b0711 !important;
+    border-color: #ffffff !important;
+}
+
+.custom-card {
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    border-radius: 12px;
+    height: 80px;
+}
+
+/* --------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+.footer {
+    background-image: url(img/project/footer-bg.png);
+    background-color: #0f4982;
+    padding: 40px 0 20px;
+}
+
+.footer-text {
+    font-family: "Inter", sans-serif !important;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 20px;
+    max-width: 500px;
+}
+
+/* Footer titles */
+.single-footer-items h3 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Footer link lists */
+.menu-list,
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-list li,
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.menu-list li a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 0;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.menu-list li a:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+/* --------------------------------------------------
+   SOCIAL ICONS
+-------------------------------------------------- */
+.social-icon {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+    background-color: rgb(218, 213, 213);
+    color: #e4a054;
+    transition: transform 0.3s ease;
+}
+
+.social-icon li a:hover {
+    transform: translateY(-3px);
+}
+
+.social-icon li a img {
+    margin-top: -5px;
+}
+
+/* --------------------------------------------------
+   RESPONSIVE
+-------------------------------------------------- */
+@media (max-width: 768px) {
+    .footer {
+        padding: 30px 0 20px;
+    }
+
+    .single-footer-items {
+        margin-top: 30px;
+    }
+
+    .single-footer-items h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .footer-text {
+        font-size: 14px;
+    }
+
+    .card-over-carousel {
+        width: 80%;
+        top: 60%;
+    }
+}
